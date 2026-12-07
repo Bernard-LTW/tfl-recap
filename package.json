@@ -5,10 +5,8 @@
   "type": "module",
   "scripts": {
     "data": "tsx scripts/build-data.ts",
-    "predev": "npm run data",
-    "dev": "vite",
-    "prebuild": "npm run data",
-    "build": "tsc -p . && vite build",
+    "dev": "pnpm data && vite",
+    "build": "pnpm data && tsc -p . && vite build",
     "preview": "vite preview",
     "test": "vitest run"
   },
@@ -26,5 +24,6 @@
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
-  }
+  },
+  "packageManager": "pnpm@11.13.1"
 }
